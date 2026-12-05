@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account · MAHA SHOP</title>
+<style>
+  :root{--bg:#fbf4f2;--ink:#2a1a22;--muted:#7a6670;--plum:#5b1f3d;--rose:#e8a2b4;--line:#ecdcd8;--err:#b3261e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:grid;place-items:center;padding:24px}
+  a{color:var(--plum);font-weight:600;text-decoration:none}
+  :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+  .box{width:100%;max-width:400px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px 30px}
+  .logo{font-family:Georgia,serif;font-size:1.4rem;font-weight:700;letter-spacing:.04em;color:var(--plum);display:block;text-align:center;margin-bottom:6px}
+  .welcome{text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:24px}
+  h1{font-family:Georgia,serif;font-size:1.9rem;color:var(--plum);margin-bottom:20px}
+  label{display:block;font-size:.9rem;font-weight:600;margin-bottom:6px}
+  input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:12px;font-size:1rem;margin-bottom:16px;background:var(--bg)}
+  input:focus{outline:none;border-color:var(--plum)}
+  .btn{width:100%;background:var(--plum);color:#fff;padding:14px;border:0;border-radius:999px;font-size:1rem;font-weight:600;cursor:pointer}
+  .btn:hover{background:#431530}
+  #msg{min-height:1.3em;font-size:.9rem;margin-bottom:12px}
+  #msg.err{color:var(--err)} #msg.ok{color:#2e6b4f}
+  .new{text-align:center;margin-top:20px;font-size:.95rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <a class="logo" href="maha-shop.html">MAHA SHOP</a>
+  <p class="welcome">Join MAHA SHOP</p>
+  <h1>Create account</h1>
+
+  <form id="form" novalidate>
+    <label for="name">Full name</label>
+    <input id="name" autocomplete="name">
+
+    <label for="mobile">Mobile number</label>
+    <input id="mobile" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national">
