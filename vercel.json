@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    {"source": "/api/create-order", "destination": "https://asia-south1-YOUR_PROJECT_ID.cloudfunctions.net/createOrder"},
+    {"source": "/api/verify-payment", "destination": "https://asia-south1-YOUR_PROJECT_ID.cloudfunctions.net/verifyPayment"}
+  ]
+}
