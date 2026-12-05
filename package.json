@@ -1,0 +1,13 @@
+
+{
+  "name": "maha-shop",
+  "version": "1.0.0",
+  "description": "MAHA SHOP clothing store",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
