@@ -1,0 +1,5 @@
+import {money} from "./firebase.js";
+const box=document.querySelector("#cart-items"),total=document.querySelector("#total"),msg=document.querySelector("#message");
+let cart=JSON.parse(localStorage.getItem("mahaCart")||"[]");
+function render(){box.innerHTML=cart.length?cart.map(p=>`<div class="cart-row"><div><b>${p.title}</b><p>${money(p.price)} each</p></div><input type="number" min="1" max="20" value="${p.qty}" data-id="${p.id}"><button class="link-btn remove" data-id="${p.id}">Remove</button></div>`).join(""):"<p>Your cart is empty. <a href='index.html'>Browse dresses</a></p>";total.textContent=money(cart.reduce((s,p)=>s+p.price*p.qty,0));box.querySelectorAll("input").forEach(i=>i.onchange=()=>{const p=cart.find(x=>x.id===i.dataset.id);p.qty=Math.max(1,Math.min(20,Number(i.value)||1));save()});box.querySelectorAll(".remove").forEach(b=>b.onclick=()=>{cart=cart.filter(p=>p.id!==b.dataset.id);save()})}
+function save(){localStorage.setItem("mahaCart",JSON.stringify(cart));render()}render();
