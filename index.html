@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAHA SHOP</title>
+<style>
+  :root{
+    --bg:#fbf4f2; --ink:#2a1a22; --muted:#7a6670; --plum:#5b1f3d; --rose:#e8a2b4; --card:#ffffff; --line:#ecdcd8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 6vw;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+  .logo{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--plum)}
+  nav{display:flex;gap:22px;align-items:center;font-size:.95rem}
+  nav a:hover{color:var(--plum)}
+  .cart{background:var(--plum);color:#fff;padding:7px 14px;border-radius:999px;font-size:.9rem}
+
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:8vh 6vw;min-height:70vh}
+  .hero .tag{display:inline-block;background:var(--rose);color:var(--plum);padding:5px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:20px}
+  .hero h1{font-family:Georgia,serif;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;color:var(--plum);margin-bottom:18px}
+  .hero p{color:var(--muted);font-size:1.1rem;max-width:34ch;margin-bottom:28px}
+  .btn{display:inline-block;background:var(--plum);color:#fff;padding:14px 28px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{background:#431530}
+  .art{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,var(--rose),#f6d5c8 60%,#fff0e8);display:grid;place-items:center;font-family:Georgia,serif;font-size:2rem;color:var(--plum);text-align:center;padding:20px}
+
+  section.collection{padding:7vh 6vw}
+  .bar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end;margin-bottom:28px}
+  .bar h2{font-family:Georgia,serif;font-size:2rem;color:var(--plum)}
+  .bar small{color:var(--muted);display:block;font-size:.95rem}
+  #search{padding:12px 18px;border:1px solid var(--line);border-radius:999px;min-width:240px;font-size:1rem;background:#fff}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .swatch{aspect-ratio:3/4}
+  .info{padding:14px 16px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .info b{font-weight:600}
