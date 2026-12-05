@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My profile · MAHA SHOP</title>
+<style>
+  :root{--bg:#fbf4f2;--ink:#2a1a22;--muted:#7a6670;--plum:#5b1f3d;--rose:#e8a2b4;--line:#ecdcd8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  a{color:var(--plum);font-weight:600;text-decoration:none}
+  :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid var(--line)}
+  .logo{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--plum)}
+  nav{display:flex;gap:22px;font-size:.95rem}
+  main{max-width:640px;margin:40px auto;padding:0 20px;display:grid;gap:26px}
+  .tag{display:inline-block;background:var(--rose);color:var(--plum);padding:5px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:10px}
+  h1{font-family:Georgia,serif;font-size:2.2rem;color:var(--plum)}
+  h2{font-family:Georgia,serif;font-size:1.5rem;color:var(--plum);margin-bottom:16px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+  .info p{padding:10px 0;border-bottom:1px solid var(--line)}
+  .info p:last-child{border-bottom:0}
+  .info b{display:inline-block;min-width:80px;color:var(--muted);font-weight:600}
+  .order{padding:16px 0;border-bottom:1px solid var(--line)}
+  .order:last-child{border-bottom:0}
+  .top{display:flex;justify-content:space-between;font-weight:600}
+  .meta{color:var(--muted);font-size:.9rem}
+  .empty{color:var(--muted)}
+  .empty a{display:inline-block;margin-top:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo">MAHA SHOP</span>
+  <nav>
+    <a href="maha-shop.html">Shop</a>
+    <a href="cart.html">Cart</a>
+    <a href="#" id="logout">Logout</a>
+  </nav>
