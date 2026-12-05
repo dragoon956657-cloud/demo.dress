@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · MAHA SHOP</title>
+<style>
+  :root{--bg:#fbf4f2;--ink:#2a1a22;--muted:#7a6670;--plum:#5b1f3d;--rose:#e8a2b4;--line:#ecdcd8;--err:#b3261e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  a{color:var(--plum);font-weight:600;text-decoration:none}
+  :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid var(--line)}
+  .logo{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--plum)}
+  main{max-width:520px;margin:40px auto;padding:0 20px}
+  .tag{display:inline-block;background:var(--rose);color:var(--plum);padding:5px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:12px}
+  h1{font-family:Georgia,serif;font-size:2.2rem;color:var(--plum);margin-bottom:22px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 26px}
+  label{display:block;font-size:.9rem;font-weight:600;margin-bottom:6px}
+  input,textarea{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;margin-bottom:16px;background:var(--bg)}
+  textarea{resize:vertical;min-height:80px}
+  input:focus,textarea:focus{outline:none;border-color:var(--plum)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .total{display:flex;justify-content:space-between;font-size:1.1rem;font-weight:600;padding:14px 0;border-top:1px solid var(--line);margin-top:4px}
+  #msg{min-height:1.3em;font-size:.9rem;margin:8px 0}
+  #msg.err{color:var(--err)} #msg.ok{color:#2e6b4f}
+  .btn{width:100%;background:var(--plum);color:#fff;padding:14px;border:0;border-radius:999px;font-size:1rem;font-weight:600;cursor:pointer}
+  .btn:hover{background:#431530}
+  .btn:disabled{opacity:.6;cursor:wait}
+  .note{color:var(--muted);font-size:.85rem;margin-top:14px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo">MAHA SHOP</span>
+  <a href="maha-shop.html">Back to cart</a>
+</header>
+
+<main>
